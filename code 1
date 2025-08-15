@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Abhi Products</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCW6za7NEbBM67DqY4jeFHgf5P_2ThaBQEpA&s') no-repeat center center fixed;
+            background-size: cover;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .main-box {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: auto;
+            text-align: center;
+        }
+
+        h1 {
+            color: teal;
+            font-size: 36px;
+        }
+
+        p.caption {
+            font-style: italic;
+            color: gray;
+        }
+
+        h2 {
+            color: #0f766e;
+        }
+
+        .product {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+
+        .product img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            display: block;
+            margin: 10px auto;
+        }
+
+        .product-name {
+            font-size: 22px;
+            font-weight: bold;
+            color: #008080;
+        }
+
+        .product-price {
+            color: #0f766e;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .contact {
+            margin-top: 30px;
+        }
+
+        .contact a {
+            color: #008080;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+
+        .quality {
+            margin-top: 20px;
+            background-color: #e0f2f2;
+            display: inline-block;
+            padding: 10px;
+            border-radius: 5px;
+            font-weight: bold;
+            color: #006666;
+        }
+    </style>
+</head>
+<body>
+    <div class="main-box">
+        <h1>Abhi</h1>
+        <p class="caption">“Fuel your day with crunch, nature’s way.”</p>
+
+        <h2>Our Products</h2>
+
+        <div class="product">
+            <div class="product-name">Cashew</div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRbh6X-kD_HxiYApGMmcAIb8BNbdcPMz5KGbg&s" alt="Cashew">
+            <div class="product-price">₹ 800/kg</div>
+        </div>
+
+        <div class="product">
+            <div class="product-name">Dates</div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0oSlgB3dAwRZqgOYr5YOZaUwe9viTM7iYHsUF2V2EPeDxzr91prwF_w&s=10" alt="Dates">
+            <div class="product-price">₹ 350/kg</div>
+        </div>
+
+        <div class="product">
+            <div class="product-name">Almond</div>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC5XC7IzZhRYA9FOo2b_aStlaTMAMVXk1cNg&s" alt="Almond">
+            <div class="product-price">₹ 700/kg</div>
+        </div>
+
+        <div class="quality">Our Quality &gt; Others</div>
+
+        <div class="contact">
+            <h3>Abhinav Says:</h3>
+            <p>I'm Abhi! ★</p>
+            <p>Abhi's Dry Fruits</p>
+            <p>
+                Contact: <a href="mailto:abhinavmohan2007@gmail.com">abhinavmohan2007@gmail.com</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
